@@ -21,8 +21,9 @@ Download the `.dmg` for your architecture from the [latest release](https://gith
 
 Download from the [latest release](https://github.com/runwork-ai/desktop/releases/latest):
 
-- **AppImage**: `Runwork_*_amd64.AppImage`
 - **Debian/Ubuntu**: `Runwork_*_amd64.deb`
+- **Fedora/RHEL**: `Runwork-*-1.x86_64.rpm`
+- **AppImage**: `Runwork_*_amd64.AppImage` (portable, runs on any distribution)
 
 ### Windows
 
