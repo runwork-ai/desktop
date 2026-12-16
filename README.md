@@ -36,7 +36,7 @@ Runwork Desktop checks for updates automatically on launch. When a new version i
 ## What it does
 
 - System tray with workspace status (syncing, connected, errors)
-- Launch AI agents (Claude Code, Cursor, Windsurf, Codex, Gemini) from the menu bar
+- Launch AI agents (Claude Code, Cursor, Windsurf, Codex, Antigravity) from the menu bar
 - Automatic config sync between your workspace and local agent configurations
 - Native notifications for workspace events
 - Quick access to your web dashboard
